@@ -1,0 +1,4 @@
+name: JustCheck
+version: '${project.version}'
+main: ru.awake.justcheck.JustCheck
+api-version: '1.16'
